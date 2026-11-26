@@ -1,0 +1,11 @@
+-target
+x86_64-windows-gnu
+-isystem
+/usr/lib/zig/libc/include/any-windows-any
+-isystem
+/usr/lib/zig/libc/include/x86_64-windows-gnu
+-I
+.
+-I
+src
+-std=c11
